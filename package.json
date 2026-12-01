@@ -20,7 +20,7 @@
   "dependencies": {
     "adm-zip": "^0.6.1",
     "esbuild": "^0.25.0",
-    "glob": "^10.5.0",
+    "glob": "^14.0.6",
     "yargs": "^17.7.2"
   },
   "devDependencies": {
